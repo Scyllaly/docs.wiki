@@ -4,8 +4,9 @@
 ## cloudflare
 {"provider":"cloudflare","email":"","api_key":""}
 
-email: 你的floudflare登录账号
-api_key: 登录cloudflare后，点右上角人头，点 “My Profile” -> 找到 “API TOKEN” -> 找到 “Global API Key” -> 点 “View” 查看值
+email: Your floudflare Account
+
+api_key: log in your cloudflare, Point to the top right ICON -> "My Profile" -> "API TOKEN" -> "Global API Key" -> click "View", got it.
 
 ## gandi
 {"provider":"gandi","api_key":""}
