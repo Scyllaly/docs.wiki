@@ -1,10 +1,10 @@
-## VNet后端
+## VNET系列后端
 
-#### VNet
+#### VNET
 - 基于Go语言开发的Shadowsocks
 
-#### VNet-V2Ray
+#### VNET-V2Ray
 - 基于Go语言开发的V2Ray
 
-#### VNet-Trojan
+#### VNET-Trojan
 - 基于Go语言开发的Trojan
