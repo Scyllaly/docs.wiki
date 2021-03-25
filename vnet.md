@@ -2,10 +2,10 @@
 
 - VNet
 
-  基于Go语言的Shadowsocks实现
+  基于Go语言开发的Shadowsocks
 - VNet-V2Ray
 
-  基于Go语言的V2Ray实现
+  基于Go语言开发的V2Ray
 - VNet-Trojan
 
-  基于Go语言的Trojan实现
+  基于Go语言开发的Trojan
